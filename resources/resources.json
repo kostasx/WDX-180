@@ -1841,6 +1841,12 @@
       ],
       "language": [
         "en"
+      ],
+      "reviewers": [
+        {
+          "github": "https://github.com/asterisg",
+          "review": "As the guy on the video mentions 'This video is not on how to be a git newbie, but how to be a git expert.' All in all, great video, very explanatory, in-depth analysis of all the basic git features that a developer is gonna come across and gets it all covered in under an hour. However, since the video is suited for people with intermediate experience on git, this video in my opinion can be used as a later recap/revision on the tool and to clarify some of the features it provides. Mostly, due to the fact that there are no screenshots/clips using the commands on a terminal, I think it requires a great understanding of both git and the linux terminal."
+        }
       ]
     },
     "the-undersea-cable-that-linked-the-world": {
@@ -2202,6 +2208,19 @@
         "git",
         "branches",
         "interactive"
+      ]
+    },
+    "getting-started-what-is-git": {
+      "identifier": "https://git-scm.com/book/en/v2/Getting-Started-What-is-Git%3F",
+      "title": "What is Git?",
+      "type": "Official Documentation",
+      "tags": [
+        "git"
+      ],
+      "reviewers": [
+        {
+          "rating": 0.8
+        }
       ]
     },
     "git-remotes-fundamentals": {
@@ -2917,6 +2936,7 @@
     },
     "what-is-a-software-post-mortem": {
       "type": "Blog Post",
+      "title": "What is a Software Post-Mortem and How Do You Write One?",
       "identifier": "https://www.freecodecamp.org/news/what-is-a-software-post-mortem/"
     },
     "react-workshop-2024---routing-101---intechgrationio": {
@@ -4305,6 +4325,139 @@
         {
           "github": "mubashra21c"
         }
+      ]
+    },
+    "git-version-control-workshop": {
+      "type": "YouTube",
+      "duration": 1991,
+      "title": "Git Version Control Workshop!",
+      "date": "05/10/2020",
+      "youtube": {
+        "id": "Ci2pqR8RJzc",
+        "channel_id": "UCa6kP6qEgN6VL1lraEiybmw",
+        "channel_title": "Anna Skoulikari",
+        "thumbnail_url": "https://i.ytimg.com/vi/Ci2pqR8RJzc/sddefault.jpg"
+      },
+      "language": [
+        "en"
+      ],
+      "reviewers": [
+        {
+          "github": "https://github.com/asterisg",
+          "review": "Works on masters. Works on macOS. Requires basic understanding of UNIX file system. No example of working with a remote repo."
+        }
+      ]
+    },
+    "wdx180-live-sessions---html-css-flexbox-basics-for-beginners-quick-intro": {
+      "type": "YouTube",
+      "duration": 4942,
+      "title": "WDX180 Live Sessions - HTML, CSS & Flexbox basics for beginners (Quick intro)",
+      "date": "01/11/2024",
+      "youtube": {
+        "id": "jfJLL4FeBpE",
+        "channel_id": "UCQackSPQdLdcVwfHaydsSAA",
+        "channel_title": "in-tech-gration",
+        "thumbnail_url": "https://i.ytimg.com/vi/jfJLL4FeBpE/sddefault.jpg"
+      },
+      "tags": [
+        "WDX",
+        "WDX180",
+        "intechgration",
+        "web development",
+        "beginner",
+        "coding",
+        "learning",
+        "learn",
+        "web dev",
+        "developer",
+        "programming",
+        "frontend",
+        "deploy",
+        "free",
+        "how to",
+        "code",
+        "coder",
+        "HTML",
+        "server",
+        "web server",
+        "Internet",
+        "web",
+        "course",
+        "repo",
+        "website",
+        "newbie",
+        "html",
+        "html5",
+        "css",
+        "css3",
+        "basics",
+        "fundamentals",
+        "flexbox",
+        "justify-content",
+        "align-items",
+        "flex",
+        "box model",
+        "box",
+        "box-sizing",
+        "border-box",
+        "block elements",
+        "inline elements",
+        "block vs inline",
+        "line height",
+        "inline browser",
+        "vscode",
+        "relative units"
+      ],
+      "language": [
+        "en"
+      ]
+    },
+    "wdx180---live-sessions-introduction-to-css-grid": {
+      "type": "YouTube",
+      "duration": 7866,
+      "title": "WDX180 - Live Sessions: Introduction to CSS Grid",
+      "date": "08/06/2025",
+      "youtube": {
+        "id": "9164u4MbdHo",
+        "channel_id": "UCQackSPQdLdcVwfHaydsSAA",
+        "channel_title": "in-tech-gration",
+        "thumbnail_url": "https://i.ytimg.com/vi/9164u4MbdHo/sddefault.jpg"
+      },
+      "tags": [
+        "css",
+        "css grid",
+        "grid",
+        "layout",
+        "ui",
+        "user interface",
+        "frontend",
+        "learning",
+        "intro",
+        "introduction",
+        "coding",
+        "Kostas Minaidis",
+        "WDX180",
+        "WDX",
+        "Web Development X",
+        "web dev",
+        "developer",
+        "learn",
+        "code",
+        "coder",
+        "programmer",
+        "grid-template-columns",
+        "grid-template-rows",
+        "grid-auto-rows",
+        "CSS GRID",
+        "CSS Grid",
+        "HTML",
+        "CSS",
+        "UI",
+        "software",
+        "development"
+      ],
+      "language": [
+        "en"
       ]
     }
   },
